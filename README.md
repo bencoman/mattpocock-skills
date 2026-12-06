@@ -1,3 +1,8 @@
+> **This is Ben Coman's fork of [mattpocock/skills](https://github.com/mattpocock/skills), branch `ben-release`.**
+> It is the default branch because Claude installs the plugin from it. It holds Matt's skills plus a few local changes (see `git log main..ben-release`).
+> `main` mirrors upstream unchanged. Contributions go to Matt's repo from branches cut from `main`.
+> For the real project, documentation and support, go to [mattpocock/skills](https://github.com/mattpocock/skills).
+
 <p>
   <a href="https://www.aihero.dev/s/skills-newsletter">
     <picture>
